@@ -17,4 +17,4 @@ __pycache__/
 .idea
 
 # dotenv무시설정
-.dotenv
+.env
