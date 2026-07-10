@@ -1,0 +1,7 @@
+.idea
+
+# dotenv 무시설정
+.env
+
+models/
+catboost_info/
