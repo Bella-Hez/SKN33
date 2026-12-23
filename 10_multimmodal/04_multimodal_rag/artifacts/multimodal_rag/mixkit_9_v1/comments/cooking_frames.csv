@@ -1,0 +1,24 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+4b01e4622ceac40d,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000010.jpg,10,0.4170833333333333,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬 안에 잘게 썬 양파와 고기처럼 보이는 재료가 담겨 있다.  
+나무 주걱이 팬 안의 재료를 저어 익히고 있다.  
+팬은 가스레인지 위에 놓여 있으며 아래에서 파란 불꽃이 보인다.  
+팬 바닥과 가장자리에 갈색으로 그을린 흔적이 있고, 주변에는 다른 버너와 조리대가 보인다.",gpt-5.6-luna,scene_v1
+357d9af6f65c57e0,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000045.jpg,45,1.8768749999999998,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬 안에 잘게 썬 양파와 재료가 들어 있고, 나무 주걱이 세워져 있습니다.  
+재료는 기름에 볶이고 있으며 주걱으로 저어지는 모습입니다.  
+프라이팬은 가스레인지 위에 놓여 있고 아래 버너에서 파란 불꽃이 보입니다.  
+팬 가장자리와 바닥에는 갈색 얼룩이 있으며, 주변에 여러 개의 가스 버너가 함께 보입니다.",gpt-5.6-luna,scene_v1
+13fb3edc268e6d3e,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000081.jpg,81,3.3783749999999997,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬에 잘게 썬 고기와 양파처럼 보이는 재료가 담겨 있고, 나무 주걱이 재료를 저으며 볶고 있다.  
+팬은 가스레인지 위에 놓여 있으며 아래쪽에서 파란 불꽃이 보인다.  
+주변에는 여러 개의 가스레인지 화구와 금속 조리대가 보인다.  
+팬 가장자리에 기름때와 갈색 얼룩이 있고, 재료가 팬 전체에 넓게 퍼져 있는 점이 눈에 띈다.",gpt-5.6-luna,scene_v1
+3baf248160647c71,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000116.jpg,116,4.838166666666666,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬 안에 잘게 썬 분홍빛 재료가 넓게 펼쳐져 있다.  
+나무 주걱이 팬 안의 재료를 누르거나 저으면서 움직이고 있다.  
+팬은 파란 불꽃이 켜진 가스레인지 위에 놓여 있으며, 주변에 다른 버너와 금속 격자가 보인다.  
+팬 가장자리는 사용 흔적이 있는 갈색빛을 띠고, 재료 일부는 기름에 젖어 반짝인다.",gpt-5.6-luna,scene_v1
+1fb84f86b95f8c23,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000152.jpg,152,6.339666666666666,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬 안에 잘게 썬 양파와 여러 재료가 기름에 담겨 있다.  
+나무 주걱이 팬 안의 재료를 저으며 조리하고 있다.  
+팬은 가스레인지 위에 놓여 있으며, 주변에 여러 개의 버너와 금속 조리대가 보인다.  
+팬의 바깥쪽에는 갈색 얼룩과 사용 흔적이 뚜렷하다.",gpt-5.6-luna,scene_v1
+739e9ec7d8358650,cooking,cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cooking.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cooking/cooking_frame0000187.jpg,187,7.799458333333333,https://mixkit.co/free-stock-video/frying-diced-bacon-in-a-skillet-43063/,"프라이팬 안에 다진 고기처럼 보이는 재료가 들어 있고, 나무 주걱이 재료를 젓고 있다.  
+팬은 가스레인지 위에 놓여 있으며, 주변에 여러 개의 버너와 금속 격자가 보인다.  
+팬 바닥에는 기름이나 수분이 고여 있고, 팬 가장자리는 사용 흔적이 있는 갈색으로 변색되어 있다.",gpt-5.6-luna,scene_v1

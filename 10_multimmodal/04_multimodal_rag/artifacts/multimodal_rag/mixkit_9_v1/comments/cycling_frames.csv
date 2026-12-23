@@ -1,0 +1,25 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+ae2eeaefb5ffdb5f,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000016.jpg,16,0.6673333333333333,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 셔츠와 검은 바지를 입은 남성이 자전거를 타고 있다.  
+남성은 핸들을 잡고 몸을 앞으로 숙인 채 이동하고 있다.  
+장면은 나무와 관목이 있는 야외의 포장된 길이며, 자전거의 앞부분은 화면 아래쪽에서 일부 잘려 보인다.  
+남성의 셔츠에는 여러 개의 작은 어두운 점무늬가 있고, 뒤쪽에는 곡선형 도로와 잔디가 보인다.",gpt-5.6-luna,scene_v1
+801a6cc1c25d9f1b,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000072.jpg,72,3.0029999999999997,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 셔츠와 검은 바지를 입은 남성이 빨간색 자전거를 타고 있다.  
+남성은 몸을 앞으로 숙인 채 양손으로 핸들을 잡고 있다.  
+장면은 나무와 관목이 있는 야외 잔디밭 옆으로, 뒤쪽에 밝은색 보행로와 노란색 경계물이 보인다.  
+자전거의 빨간 핸들 부분과 화면 오른쪽 아래의 노란색 경계물이 눈에 띈다.",gpt-5.6-luna,scene_v1
+7bb43de95da61bdd,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000128.jpg,128,5.338666666666667,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 긴소매 상의와 검은 바지를 입은 남성이 자전거를 타고 있다.  
+그는 자전거의 붉은색 드롭 핸들바를 잡고 몸을 앞으로 숙인 채 이동하고 있다.  
+주변에는 잔디밭과 나무, 낮은 생울타리가 있으며 자전거도로 옆에 보도가 이어져 있다.  
+도로 가장자리는 노란색으로 칠해져 있고, 자전거의 얇은 바퀴와 붉은 핸들바가 두드러진다.",gpt-5.6-luna,scene_v1
+5bf1016bd79d9ea2,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000184.jpg,184,7.674333333333333,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 셔츠와 검은 바지를 입은 남성이 빨간 자전거를 타고 있다.  
+남성은 자전거의 핸들을 잡고 몸을 앞으로 숙인 채 이동하고 있다.  
+장소는 나무와 잔디가 있는 야외 산책로 주변이며, 뒤쪽에 나무 울타리와 노란색 연석이 보인다.  
+빨간 자전거와 노란 연석, 햇빛과 나뭇잎 그림자가 장면의 시각적 특징이다.",gpt-5.6-luna,scene_v1
+1f72dada66b3d602,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000240.jpg,240,10.01,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 셔츠와 검은 바지를 입은 남성이 자전거를 타고 있다.  
+그는 몸을 앞으로 숙인 채 양손으로 빨간색 드롭 핸들바를 잡고 있다.  
+장소는 금속 난간이 설치된 야외 도로로, 뒤쪽에 나무와 초록색 식물이 보인다.  
+자전거의 빨간 핸들바와 노란색 도로선이 화면에서 두드러진다.",gpt-5.6-luna,scene_v1
+1e6fc5f900090371,cycling,cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/cycling.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/cycling/cycling_frame0000296.jpg,296,12.345666666666666,https://mixkit.co/free-stock-video/cyclist-riding-down-street-194/,"회색 셔츠와 검은 바지를 입은 남성이 자전거를 타고 있다.  
+남성은 몸을 앞으로 숙인 채 빨간 드롭 핸들바를 양손으로 잡고 있다.  
+장소는 금속 난간이 설치된 길이며, 뒤쪽에 나무와 풀이 우거져 있다.  
+자전거의 빨간 핸들바와 어두운 색감의 화면이 두드러진다.",gpt-5.6-luna,scene_v1
