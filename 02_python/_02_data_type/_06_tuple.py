@@ -18,6 +18,7 @@ print(t5, type(t5))
 
 
 
+
 # tuple 인덱싱, 읽기전용(수정불가)
 tpl = ('a', 'b', 'c', 'd')
 print(tpl[0], tpl[1], tpl[2], tpl[3])

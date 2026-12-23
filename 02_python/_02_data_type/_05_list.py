@@ -44,6 +44,7 @@ print("insert 후 lst: ", lst)
 print("insert 후 lst id: ", id(lst))
 print("insert 후 id 비교: ", before_id == id(lst))
 
+
 # list update(수정)
 # list[인덱스] = 값 (변수에 값을 대입해서 변경)
 print("---list update---")
