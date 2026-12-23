@@ -69,5 +69,5 @@ select * from tbl_payment;
 select * from tbl_payment_order;
 
 
-# 테이블 구조 조회 (컬럼명, 자료형, 제약조건, 추가설정)
+# 테이블 구조 조회 (컬럼명, 자료형, 제약조건, 추가설정
 desc tbl_menu; # desc : description, 설명 출력
