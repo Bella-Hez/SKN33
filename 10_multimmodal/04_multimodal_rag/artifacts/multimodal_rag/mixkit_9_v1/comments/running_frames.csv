@@ -1,0 +1,20 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+6fd8367998d2933a,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000036.jpg,36,1.5014999999999998,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"짧은 바지를 입은 사람의 다리와 검은 운동화가 보인다.  
+사람이 흙길 위를 걷고 있으며, 한쪽 발은 앞으로 내딛고 다른 발은 뒤에 놓여 있다.  
+주변은 나무가 있는 숲속 길이고, 햇빛과 나뭇가지 그림자가 길 위에 드리워져 있으며 운동화 밑창의 붉은색이 두드러진다.",gpt-5.6-luna,scene_v1
+a56a0644862c4a92,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000165.jpg,165,6.881874999999999,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"짧은 바지와 검은 양말, 운동화를 착용한 사람의 하반신이 보인다.  
+사람은 흙길 위를 달리고 있으며, 한쪽 발을 앞으로 내딛고 다른 발을 들어 올린 자세다.  
+주변에는 나무가 늘어선 숲길과 흙길이 보이고, 강한 햇빛과 나뭇가지 그림자가 길 위에 드리워져 있다.",gpt-5.6-luna,scene_v1
+e28d67442444bbb7,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000295.jpg,295,12.303958333333332,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"숲길 위에 달리는 사람의 하반신이 보인다.  
+인물은 흙길을 따라 앞으로 달리고 있으며, 한쪽 발을 들어 올린 모습이다.  
+주변에는 나무가 빽빽하게 서 있고, 햇빛과 나무 그림자가 길 위에 드리워져 있다.  
+특히 들어 올린 신발의 붉은 밑창이 어두운 숲 배경과 대비된다.",gpt-5.6-luna,scene_v1
+6783f12da1c4a51d,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000424.jpg,424,17.68433333333333,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"붉은 상의와 검은 반바지를 입은 사람이 화면 중앙에서 달리고 있다.  
+사람은 나무가 늘어선 흙길 위를 앞쪽으로 이동하고 있다.  
+주변은 숲으로 둘러싸여 있으며, 햇빛과 나무 그림자가 길 위에 드리워져 있다.",gpt-5.6-luna,scene_v1
+11d962fbe4bf391b,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000554.jpg,554,23.106416666666664,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"숲길 중앙에 빨간 상의와 어두운색 반바지를 입은 사람이 보인다.  
+그 사람은 나무가 늘어선 흙길을 따라 앞쪽으로 달리고 있다.  
+주변에는 큰 나무와 풀밭이 있으며, 햇빛과 나뭇가지 그림자가 길 위에 길게 드리워져 있다.",gpt-5.6-luna,scene_v1
+4da4390f549d36b7,running,running.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/running.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/running/running_frame0000683.jpg,683,28.486791666666665,https://mixkit.co/free-stock-video/runner-training-in-a-park-722/,"분홍색 상의와 검은색 하의를 입은 사람이 화면 중앙의 흙길을 달리고 있다.  
+양쪽에는 큰 나무들이 늘어서 있고, 주변에 풀과 흙으로 된 숲속 공간이 보인다.  
+햇빛과 나뭇가지 그림자가 길 위에 드리워져 있으며, 인물은 등을 보인 채 멀어지는 모습이다.",gpt-5.6-luna,scene_v1

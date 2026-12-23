@@ -1,0 +1,23 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+0a1353966197558a,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000020.jpg,20,0.6666666666666666,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"초록색 상의와 검은색 반바지를 입은 사람, 회색 상의와 검은색 반바지를 입은 사람이 운동장 앞쪽에 서 있다.  
+오른쪽 아래에는 노란색 축구공이 보이고, 두 사람 뒤쪽 골대 앞에는 파란색 상의를 입은 사람이 서 있다.  
+장소는 철망과 나무로 둘러싸인 축구장으로 보이며, 화면 오른쪽 아래의 흐릿하게 포착된 축구공과 낮은 시점이 눈에 띈다.",gpt-5.6-luna,scene_v1
+a94fc4bb2f8b88b6,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000090.jpg,90,3.0,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"여러 명의 성인 남성이 축구공 주변에 모여 있고, 한 남성은 초록색 상의를 입고 서 있습니다.  
+앞쪽의 선수들이 인조잔디 위에서 노란색 축구공을 발로 다루며 움직이고 있습니다.  
+장면은 철망으로 둘러싸인 야외 축구장에서 촬영되었으며, 뒤쪽에 나무와 파란색 상의를 입은 사람이 보입니다.  
+낮은 시점에서 촬영되어 선수들의 다리와 공이 화면 전경을 크게 차지하는 것이 특징입니다.",gpt-5.6-luna,scene_v1
+673d745f49754584,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000160.jpg,160,5.333333333333333,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"축구장에서 여러 명의 사람들이 공을 두고 서 있거나 움직이고 있다.  
+앞쪽의 한 사람은 검은색 반바지와 밝은색 상의를 입고 공 쪽으로 달리고 있으며, 다른 사람들도 골대 주변에 모여 있다.  
+장소는 높은 그물로 둘러싸인 인조 잔디 구장이고, 뒤쪽에는 나무와 하늘이 보이며 낮은 시점에서 촬영된 장면이다.",gpt-5.6-luna,scene_v1
+34bfc983af0fefd8,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000231.jpg,231,7.7,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"여러 명의 사람들이 축구장에서 공을 차고 있으며, 중앙에는 회색 상의와 검은 반바지를 입은 사람이 서 있다.  
+왼쪽과 중앙의 다른 사람들은 골대 주변에서 움직이고 있고, 한 사람은 팔을 들어 올리고 있다.  
+장소는 인조 잔디가 깔린 야외 축구장으로, 뒤쪽에 흰색 골대와 높은 그물망이 보인다.  
+경기장 바깥에는 나무가 늘어서 있으며, 낮은 시점에서 촬영된 장면이다.",gpt-5.6-luna,scene_v1
+e8238abead1f8c60,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000301.jpg,301,10.033333333333333,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"축구공과 함께 어린이로 보이는 사람, 성인으로 보이는 사람이 주요하게 보인다.  
+어린이로 보이는 사람은 공을 발앞에 두고 움직이고 있으며, 성인은 그 옆에 서서 걷고 있다.  
+장면은 골대가 있는 인조잔디 축구장에서 촬영되었고, 뒤쪽에는 높은 그물과 나무들이 보인다.  
+화면 아래쪽의 넓은 잔디와 골대 뒤로 드리운 그물망이 이 장면의 두드러진 시각적 특징이다.",gpt-5.6-luna,scene_v1
+ec4465304c11017f,soccer,soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/soccer.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/soccer/soccer_frame0000371.jpg,371,12.366666666666667,https://mixkit.co/free-stock-video/soccer-players-playing-on-a-field-4576/,"인조 잔디 축구장에 여러 사람이 골대 앞에 서 있다.  
+가운데의 몇몇 사람은 골대 주변에 모여 있고, 왼쪽의 한 사람은 파란색 상의를 입고 서 있다.  
+장소 뒤편에는 높은 그물과 나무가 보이며, 오른쪽 가장자리에도 한 사람이 서 있다.  
+화면 위쪽과 골대 주변을 촘촘한 보호망이 둘러싸고 있는 점이 눈에 띈다.",gpt-5.6-luna,scene_v1

@@ -1,0 +1,23 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+6941ed2acaa87302,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000012.jpg,12,0.5005,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"수영모를 쓴 상체가 큰 남성이 화면 중앙에 보이며, 오른쪽 팔과 어깨에 문신이 있다.  
+그는 수영장 물속에서 등을 보인 채 서 있거나 이동하고 있다.  
+주변에는 푸른 수영장과 붉은 기와지붕의 건물, 야자수와 맑은 파란 하늘이 보인다.  
+햇빛에 반사된 물결과 남성의 젖은 피부가 두드러진다.",gpt-5.6-luna,scene_v1
+d4ef2cb7d280ae7f,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000055.jpg,55,2.2939583333333333,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"수영모를 쓴 사람이 수영장 물속에서 등을 보인 채 서 있다.  
+그는 양손을 머리 양옆에 대고 수영모를 만지고 있다.  
+뒤로는 맑고 푸른 수영장과 붉은 기와 지붕의 건물이 보이며, 인물의 오른쪽 팔에는 문신이 있고 어깨와 등에 물방울이 맺혀 있다.",gpt-5.6-luna,scene_v1
+1a9b057a5d066d98,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000098.jpg,98,4.087416666666666,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"수영복을 입은 남성이 수영장 물속에 서서 양손으로 머리의 수영모를 만지고 있다.  
+남성의 등과 오른쪽 팔에 문신이 보이며, 몸 일부는 물에 잠겨 있다.  
+장면은 야외 수영장으로, 뒤쪽에 붉은 기와 지붕의 건물과 야자수, 맑은 하늘이 보인다.  
+햇빛을 받은 푸른 수면과 화면 중앙에 등을 보인 인물이 두드러지는 장면이다.",gpt-5.6-luna,scene_v1
+cb4b030599056c84,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000141.jpg,141,5.880875,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"한 남성이 수영장 물속에 등을 보인 채 서 있다.  
+남성의 상반신과 등 일부가 물 위로 드러나 있으며, 주변에 물결이 일고 있다.  
+수영장 뒤로 붉은 기와지붕의 낮은 건물과 야외 의자, 울타리, 나무가 보인다.  
+맑은 파란 하늘과 청록색 수영장 물이 화면을 밝게 채우고 있다.",gpt-5.6-luna,scene_v1
+034cd1abf2a9036b,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000184.jpg,184,7.674333333333333,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"넓은 푸른 수영장 안에 한 사람이 물속에서 헤엄치고 있다.  
+수영장 뒤에는 붉은 기와지붕과 흰 기둥이 있는 건물이 있으며, 주변에 의자와 난간이 보인다.  
+맑은 날씨와 밝은 햇빛 아래 수면의 반사와 물결이 선명하게 나타나고, 수중 인물은 흐릿하게 비친다.",gpt-5.6-luna,scene_v1
+c1119f7cd00ceb4e,swimming,swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/swimming.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/swimming/swimming_frame0000227.jpg,227,9.467791666666667,https://mixkit.co/free-stock-video/swimmer-in-the-pool-seen-from-behind-3170/,"넓은 청록색 수영장과 물속에 partially 보이는 한 사람이 주요하게 보인다.  
+사람은 물에 잠긴 상태로 수영장 안에 있으며, 주변 수면에는 물결과 반사광이 퍼져 있다.  
+수영장 뒤에는 붉은 기와지붕의 개방형 건물과 기둥, 의자 및 울타리가 자리하고 있다.  
+맑은 날씨와 강한 햇빛으로 수면이 밝게 반짝이는 점이 두드러진다.",gpt-5.6-luna,scene_v1

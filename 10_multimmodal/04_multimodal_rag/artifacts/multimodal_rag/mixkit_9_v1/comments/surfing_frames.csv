@@ -1,0 +1,19 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+28500f5db84564ee,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000022.jpg,22,0.9175833333333333,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"바다 위에 여러 명의 서퍼가 보이며, 가까운 파도에는 서핑보드 위에 탄 사람들과 물속에 있는 사람이 함께 보인다.  
+서퍼들은 파도를 타거나 바다 위에 떠 있고, 멀리 있는 사람들도 잔잔한 수면 위에 흩어져 있다.  
+장소는 넓은 바다이며, 뒤쪽에는 안개에 희미하게 가려진 산 능선과 흐린 하늘이 보인다.  
+전체적으로 푸르스름하고 낮은 채도의 색감과 완만하게 솟은 파도가 장면의 특징이다.",gpt-5.6-luna,scene_v1
+eaa797ceb6bbd4cc,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000100.jpg,100,4.170833333333333,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"바다 위에 서퍼 한 명과 작은 서핑보드가 보인다.  
+서퍼는 파도를 타며 이동하고 있고, 주변에는 물보라가 일고 있다.  
+넓은 바다 뒤로 안개 낀 해안 산지가 희미하게 보이며, 푸른 회색빛의 흐린 풍경과 길게 부서지는 흰 파도가 시각적 특징이다.",gpt-5.6-luna,scene_v1
+2fee375340428d86,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000178.jpg,178,7.424083333333333,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"바다 한가운데에서 서퍼 한 명이 파도를 타고 있다.  
+서퍼의 뒤로 흰 포말이 길게 일며 파도가 부서지고, 왼쪽 먼 곳에는 물 위에 있는 작은 사람이 보인다.  
+배경에는 잔잔한 수평선과 흐릿한 산 능선이 있으며, 넓은 푸른 바다와 하얀 파도의 대비가 두드러진다.",gpt-5.6-luna,scene_v1
+d74cee8dc54113f2,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000255.jpg,255,10.635625,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"넓은 바다에 큰 흰 파도가 솟아 있고, 두 명의 서퍼가 보인다. 오른쪽 서퍼는 파도의 사면에서 보드 위에 서 있으며, 왼쪽 서퍼는 물 위에 엎드린 채 있다. 배경에는 흐릿한 산 능선이 이어지고, 잔잔한 회청색 바다와 대비되는 물결의 흰 포말이 화면을 가로지른다.",gpt-5.6-luna,scene_v1
+38558b7570bafa10,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000333.jpg,333,13.888874999999999,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"넓은 바다에서 큰 파도가 일어나고 있으며, 파도 위쪽에 작은 사람이 보인다.  
+파도는 오른쪽에서 중앙 아래쪽으로 길게 부서지며 흰 포말을 만들고 있다.  
+배경에는 흐린 하늘과 안개 낀 산 능선이 보이며, 전체적으로 푸른 회색빛이 두드러진다.",gpt-5.6-luna,scene_v1
+d7ec9a4c5ba1e1f3,surfing,surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/surfing.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/surfing/surfing_frame0000411.jpg,411,17.142125,https://mixkit.co/free-stock-video/surfer-riding-the-waves-1076/,"바다 위에 한 사람이 서핑보드 위에 서 있다.  
+인물은 해안 쪽으로 밀려오는 파도를 타고 이동하고 있다.  
+넓은 바다와 구름 낀 하늘이 보이며, 오른쪽 뒤편에는 안개에 덮인 산과 해안선이 펼쳐져 있다.  
+파도는 길게 굽은 흰 포말을 이루고 있어 화면에서 두드러진다.",gpt-5.6-luna,scene_v1

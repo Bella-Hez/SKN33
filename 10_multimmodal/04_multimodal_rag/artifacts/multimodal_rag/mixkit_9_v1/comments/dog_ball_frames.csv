@@ -1,0 +1,22 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+3a1fcf5209cb3852,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000025.jpg,25,1.0427083333333333,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"검은색 개 한 마리와 두 사람이 주요하게 보이며, 개는 분홍색 목줄이나 하네스를 착용하고 있다.  
+왼쪽의 남성과 오른쪽의 여성은 잔디밭에 몸을 낮춘 채 개를 향해 손을 내밀고 있다.  
+뒤에는 나무가 있는 야외 공간과 지붕이 있는 주택이 보이며, 여성은 체크무늬 셔츠를 입고 있고 개의 검은 털과 분홍색 장비가 눈에 띈다.",gpt-5.6-luna,scene_v1
+03732cd25b3233d3,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000114.jpg,114,4.75475,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"화면에는 분홍색 목걸이를 한 큰 검은 개와 남성, 여성이 보인다.  
+개는 여성 쪽을 바라보고 있고, 여성은 한 손을 개 앞에 내밀고 있으며 남성은 개 뒤에 서 있다.  
+장면은 나무와 잔디가 있는 주택 앞마당으로, 뒤쪽에 기와지붕과 현관이 보인다.  
+여성은 파란색과 노란색 체크무늬 셔츠를 입고 앉아 있으며, 개의 검은 털과 분홍색 목걸이가 눈에 띈다.",gpt-5.6-luna,scene_v1
+51e3b4c5611ea5ed,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000204.jpg,204,8.5085,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"왼쪽에 체크무늬 셔츠를 입은 남성이 잔디밭에 몸을 낮추고 있고, 오른쪽에는 체크무늬 셔츠를 입은 여성이 앉아 있다.  
+두 사람 사이의 잔디 위로 검은색 개 한 마리가 움직이고 있다.  
+장면은 나무가 있는 주택 앞마당이며, 뒤쪽에 기와 지붕과 테라스가 보인다.  
+햇빛이 비치는 야외 풍경과 두 사람의 서로 다른 색상 체크무늬 셔츠가 눈에 띈다.",gpt-5.6-luna,scene_v1
+6c38931d97d20cd3,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000293.jpg,293,12.220541666666666,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"잔디밭에 남성과 여성이 검은색 개와 함께 있다.  
+남성은 쪼그려 앉아 개의 앞쪽을 만지고 있으며, 여성은 개의 등 쪽으로 손을 뻗고 있다.  
+뒤에는 나무와 잔디, 붉은 기와 지붕의 주택이 보이며, 햇빛이 비치는 야외 장면이다.",gpt-5.6-luna,scene_v1
+34f7aa4cc859a612,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000383.jpg,383,15.974291666666666,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"남성과 여성이 검은 개와 함께 있으며, 남성은 개를 쓰다듬고 여성은 옆에서 손을 내밀고 있다.  
+장면은 나무와 잔디가 있는 야외 주택 앞에서 촬영되었고, 뒤쪽에 돌벽과 기와 지붕의 건물이 보인다.  
+개는 분홍색 스카프를 착용하고 있으며, 남성과 여성은 각각 체크무늬 셔츠를 입고 있다.",gpt-5.6-luna,scene_v1
+6aac5b7611bdfca1,dog_ball,dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/dog_ball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/dog_ball/dog_ball_frame0000472.jpg,472,19.686333333333334,https://mixkit.co/free-stock-video/man-and-woman-playing-with-a-dog-in-a-garden-42719/,"체크무늬 셔츠를 입은 남성과 여성이 마당에 있고, 검은색 개 한 마리가 두 사람 사이를 지나가고 있다.  
+남성은 쪼그려 앉아 한쪽 팔을 뻗고 있으며, 여성은 서서 개 쪽을 바라보고 있다.  
+장면은 나무와 잔디가 있는 주택 마당으로, 뒤쪽에 기와 지붕과 돌벽이 있는 건물이 보인다.  
+햇빛이 강하게 비치고 나뭇가지와 잎의 그림자가 드리워진 야외 풍경이다.",gpt-5.6-luna,scene_v1

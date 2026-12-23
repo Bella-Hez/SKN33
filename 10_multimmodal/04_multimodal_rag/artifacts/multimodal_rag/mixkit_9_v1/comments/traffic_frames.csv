@@ -1,0 +1,25 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+2b6ce950afc709db,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000020.jpg,20,0.6666666666666666,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"여러 명의 보행자가 횡단보도를 건너고 있으며, 일부는 우산이나 가방을 들고 있다.  
+도로에는 노란색 택시 여러 대와 검은색·흰색 승용차가 보인다.  
+장면은 차량 도로와 인도가 만나는 도심 교차로로, 신호등과 건물 가장자리, 차선 표시가 배경에 있다.  
+높은 곳에서 내려다본 구도와 넓은 흰색 횡단보도, 노란 택시들이 두드러지는 것이 시각적 특징이다.",gpt-5.6-luna,scene_v1
+5fe21f7f4f9e1ecc,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000092.jpg,92,3.066666666666667,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"도로에 노란색 택시 여러 대와 검은색·흰색 승용차들이 교차로 앞에 서 있다.  
+횡단보도에는 여러 보행자가 길을 건너고 있으며, 일부는 신호등 주변에 서 있다.  
+장면은 건물과 인도가 있는 도심 교차로로, 차로와 횡단보도 표시가 선명하게 보인다.  
+노란 택시가 여러 대 연이어 배치된 점과 넓은 흰색 사선 횡단보도가 두드러진다.",gpt-5.6-luna,scene_v1
+076b134a25849d30,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000164.jpg,164,5.466666666666667,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"도로 교차로에 흰색 SUV와 여러 대의 승용차, 화물차처럼 보이는 삼륜 차량이 보인다.  
+차량들은 횡단보도 앞과 교차로 주변에 서 있거나 이동 중이며, 왼쪽 인도에서는 여러 보행자가 걷고 있다.  
+장면은 건물과 인도가 이어진 도심 도로의 교차로로, 신호등과 방향 표시, 녹색 도로 표지판이 함께 보인다.  
+넓은 흰색 사선 횡단보도와 도로 중앙의 노란 기둥, 높은 시점에서 내려다본 구도가 눈에 띈다.",gpt-5.6-luna,scene_v1
+47707db78d8dafa0,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000236.jpg,236,7.866666666666666,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"도로 교차로에 파란색 대형 버스와 여러 대의 승용차, 횡단보도를 건너는 사람들이 보인다.  
+사람들은 넓은 흰색 횡단보도를 여러 방향으로 건너고 있으며, 차량들은 교차로 주변 차로에 정차해 있다.  
+장면은 상점과 보행자 통로가 있는 도심의 교차로로, 신호등과 도로 표지가 함께 보인다.  
+화면 중앙에는 전면에 ‘ADVANCE’라고 적힌 파란색 버스가 있고, 주변에 빨간색·검은색·흰색 차량이 밀집해 있는 점이 두드러진다.",gpt-5.6-luna,scene_v1
+e5c0cbb5a046cb1a,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000308.jpg,308,10.266666666666667,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"도심 교차로에 파란색 버스 한 대와 여러 대의 승용차가 보인다.  
+여러 보행자가 넓은 횡단보도를 건너고 있으며, 차량들은 횡단보도 앞과 교차로 주변에 줄지어 서 있다.  
+장소는 상업·업무 지역으로 보이는 거리의 교차로이고, 건물 가장자리와 신호등, 도로 표지가 배경에 있다.  
+높은 곳에서 내려다본 장면이며, 흰색 줄무늬 횡단보도와 버스 전면의 ‘ADVANCE’ 표기가 눈에 띈다.",gpt-5.6-luna,scene_v1
+bc1f86120bcc4320,traffic,traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/traffic.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/traffic/traffic_frame0000380.jpg,380,12.666666666666666,https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/,"교차로에 노란 택시 두 대와 검은색·흰색 승용차, 흰색 밴이 보인다.  
+차량들은 여러 차로와 횡단보도 주변에 배치되어 있고, 왼쪽 인도에는 많은 보행자가 모여 있다.  
+장소는 도심의 넓은 교차로로, 신호등과 표지판, 건물 가장자리가 배경에 보인다.  
+넓은 흰색 사선 횡단보도와 눈에 띄는 노란 택시들이 장면의 특징이다.",gpt-5.6-luna,scene_v1

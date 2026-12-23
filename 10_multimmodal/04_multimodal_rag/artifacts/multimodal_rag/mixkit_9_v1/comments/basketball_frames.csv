@@ -1,0 +1,24 @@
+﻿frame_id,video_id,video_filename,video_path,frame_path,frame_no,timestamp_sec,source_page,description,caption_model,prompt_version
+db13baa34b521662,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000027.jpg,27,1.125,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"한 남성이 검은색 민소매 상의와 반바지를 입고 운동화를 신은 채 코트 위를 걷고 있다.  
+그는 농구 코트의 선을 따라 이동하고 있으며, 한 손은 아래로 향해 있다.  
+장소는 야외 농구 코트로, 뒤쪽에 계단과 콘크리트 벽, 나무와 화분에 심긴 식물들이 보인다.  
+코트 바닥에는 흰색 선과 붉은색·푸른색 구역이 함께 보이며, 강한 햇빛과 나뭇가지 그림자가 드리워져 있다.",gpt-5.6-luna,scene_v1
+0cd3845359051a09,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000125.jpg,125,5.208333333333333,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"한 남성이 민소매 상의와 반바지, 운동화를 착용하고 야외 코트를 가로질러 걷고 있다.  
+코트에는 농구 코트로 보이는 선과 색상 구역이 있으며, 뒤쪽에는 계단을 오르는 다른 사람이 보인다.  
+주변에는 나무와 콘크리트 벽, 벤치, 철제 울타리가 있고, 인물의 파란 양말과 강한 햇빛에 드리운 그림자가 눈에 띈다.",gpt-5.6-luna,scene_v1
+37ac3f00fa61a9ce,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000223.jpg,223,9.291666666666666,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"검은 민소매 상의와 반바지, 운동화를 착용한 남성이 화면 오른쪽을 향해 코트 위를 걷고 있다.  
+그는 한쪽 다리를 들어 올린 채 팔을 약간 앞으로 뻗고 있다.  
+장소는 농구 코트로 보이며, 뒤쪽에는 바위처럼 꾸며진 벽과 계단, 벤치, 나무와 화분이 있다.  
+코트 바닥에는 흰색 선과 붉은색 원형 표시가 보이고, 햇빛으로 인물과 나무의 그림자가 길게 드리워져 있다.",gpt-5.6-luna,scene_v1
+506fd082ca3f9a53,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000322.jpg,322,13.416666666666666,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"검은 민소매 상의와 반바지를 입은 사람이 스케이트보드 위에 서 있다.  
+그는 한쪽 팔을 앞으로 뻗은 채 왼쪽을 바라보고 있다.  
+장소는 농구 코트로 보이며, 뒤쪽에는 계단과 콘크리트 벽, 야자수와 철제 울타리가 있다.  
+코트 바닥의 중앙 원과 선 markings, 강한 햇빛과 벽에 드리운 그림자가 눈에 띈다.",gpt-5.6-luna,scene_v1
+24d208aab2249b09,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000420.jpg,420,17.5,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"한 남성이 어두운 민소매 상의와 반바지, 파란 양말과 운동화를 착용하고 있다.  
+그는 야외 코트 위를 오른쪽으로 걸어가고 있다.  
+주변에는 계단, 콘크리트 벽, 나무와 화단, 철제 울타리가 보인다.  
+코트 바닥에는 초록색과 붉은색 구역 및 흰색 선이 표시되어 있다.",gpt-5.6-luna,scene_v1
+f936ba0cc84fa934,basketball,basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/videos/basketball.mp4,artifacts/multimodal_rag/mixkit_9_v1/frames/basketball/basketball_frame0000518.jpg,518,21.583333333333332,https://mixkit.co/free-stock-video/man-bouncing-a-basketball-ball-2272/,"한 남성이 검은색 민소매 상의와 반바지를 입고 농구공 옆을 지나가고 있다.  
+그는 농구 코트 위를 걸으며 한쪽 발을 내딛고 있다.  
+코트 뒤에는 계단과 바위 형태의 벽, 나무와 화분이 보인다.  
+청록색 코트 바닥과 흰색·빨간색 원형 선, 파란 양말이 눈에 띈다.",gpt-5.6-luna,scene_v1
