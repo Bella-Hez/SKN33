@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사다리타기 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 전체 페이지에 은은하게 반짝이는 효과 (장식용, 클릭에 영향 없음) -->
+    <div class="sparkle-overlay" id="sparkleOverlay"></div>
+
+    <!-- 배경음악: 같은 폴더에 bgm.mp3 파일을 넣으면 재생됩니다.
+         (저작권이 있는 시판 음원은 직접 넣을 수 없어 파일명만 연결해 두었습니다) -->
+    <audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+    <button class="mute-toggle" id="muteToggle" onclick="toggleMute()" title="배경음악 켜기/끄기">🔈</button>
+
+    <div class="container">
+        <h1>🎪 사다리타기 게임 🎪</h1>
+
+        <!-- 설정 섹션 -->
+        <div class="setup-section" id="setupSection">
+            <div class="control-group">
+                <label for="playerCount">플레이어 수:</label>
+                <input type="number" id="playerCount" min="2" max="10" value="4">
+            </div>
+
+            <div class="input-container" id="playerInputContainer"></div>
+
+            <div class="button-group">
+                <button class="btn-start" onclick="goToLadderPage()">사다리타기 시작</button>
+            </div>
+        </div>
+
+        <!-- 사다리 확인 / 게임 섹션 -->
+        <div class="ladder-section" id="ladderSection">
+            <div class="ladder-controls" id="ladderControls">
+                <button class="btn-back" onclick="goToSetupPage()">⬅ 설정으로</button>
+                <button class="btn-refresh" onclick="refreshLadder()">🔄 새로고침</button>
+                <button class="btn-start" onclick="beginGame()">게임시작</button>
+            </div>
+            <p class="hint-text" id="hintText">사다리 모양을 확인하고, 마음에 들지 않으면 새로고침으로 바꿔보세요!</p>
+
+            <div class="current-player" id="currentPlayerDisplay"></div>
+            <canvas id="gameCanvas"></canvas>
+        </div>
+    </div>
+
+    <!-- 결과 팝업 -->
+    <div class="result-popup" id="resultPopup">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closeResultPopup()" title="닫기">✕</button>
+            <h2>🎉 게임 결과 🎉</h2>
+            <div id="resultList"></div>
+            <button class="popup-button" onclick="resetGame()">다시 하기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>글과 목록이 만드는 읽는 순서</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../assets/lesson.css" />
+    <link rel="stylesheet" href="../assets/day1.css" />
+    <script src="../assets/day1-nav.js" defer></script>
+  </head>
+  <body class="lesson-page has-day1-sidebar">
+    <a class="skip-link" href="#lesson-content">본문으로 건너뛰기</a>
+    <main id="lesson-content" class="lesson-shell">
+      <nav class="lesson-breadcrumb" aria-label="현재 위치">
+        <span>Day 1</span><span>텍스트와 목록</span>
+      </nav>
+      <header class="lesson-hero">
+        <p class="lesson-kicker">HTML 02</p>
+        <h1>글과 목록이 만드는 읽는 순서</h1>
+        <p class="lesson-lead">
+          제목·문단·목록은 정보를 위에서 아래로 이해할 수 있게 정리하는 HTML의
+          기본 단위이다.
+        </p>
+        <div class="lesson-meta">
+          <span>텍스트</span><span>부모와 자식</span>
+        </div>
+      </header>
+      <section class="lesson-section">
+        <div class="section-heading">
+          <p class="section-kicker">STRUCTURE</p>
+          <h2>내용의 순서와 묶음을 태그로 표시한다</h2>
+        </div>
+        <p>
+          <code>h1</code>은 문서의 최상위 제목, <code>p</code>는 문단이다.<br />
+          순서가 중요한 항목은 <code>ol</code>, 순서보다 묶음이 중요한 항목은
+          <code>ul</code>로 쓴다.
+        </p>
+        <p>
+          목록 안의 <code>li</code>는 부모 목록의 자식이다.<br />
+          이 계층은 다음에 CSS 선택자와 DOM 트리를 읽는 기준이 된다.
+        </p>
+        <ul class="lesson-points">
+          <li>
+            <strong><code>h1</code>과 하위 제목:</strong> <code>h1</code>은 문서
+            전체의 주제를 보여 주고 <code>h2</code>, <code>h3</code>는 그 안의
+            세부 주제를 단계적으로 나눈다.<br />
+            글자 크기를 고르기보다 내용의 계층을 기준으로 제목 수준을 선택한다.
+          </li>
+          <li>
+            <strong><code>p</code>:</strong> 제목에 대한 설명을 문장 단위가
+            아니라 의미가 이어지는 문단으로 묶는다.<br />
+            새 주제로 넘어갈 때 문단을 나누면 화면과 소스 코드 모두 읽기
+            쉬워진다.
+          </li>
+          <li>
+            <strong><code>ol</code>과 <code>ul</code>:</strong> 실행 단계처럼
+            앞뒤 순서가 중요하면 <code>ol</code>, 준비물처럼 같은 그룹이라는
+            사실이 중요하면 <code>ul</code>을 사용한다.<br />
+            화면 모양이 아니라 항목 사이의 의미 관계로 선택한다.
+          </li>
+          <li>
+            <strong><code>li</code>와 트리:</strong> 각 <code>li</code>는 목록의
+            직접 자식이며 번호나 글머리표 하나가 된다.<br />
+            목록 안에 다시 목록을 넣으면 부모·자식 단계가 한 층 더 생기며 이후
+            CSS 선택자와 DOM 탐색의 기준이 된다.
+          </li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <div class="section-heading">
+          <p class="section-kicker">EXAMPLE</p>
+          <h2>이번 주 학습 계획</h2>
+        </div>
+        <pre><code>&lt;h1&gt;이번 주 계획&lt;/h1&gt;
+&lt;p&gt;작은 단위로 확인한다.&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;문서 골격 읽기&lt;/li&gt;
+  &lt;li&gt;목록 만들기&lt;/li&gt;
+  &lt;li&gt;CSS 시작하기&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;공책 준비하기&lt;/li&gt;
+  &lt;li&gt;필기도구 챙기기&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+        <div class="demo-surface">
+          <h1>이번 주 계획</h1>
+          <p>작은 단위로 확인한다.</p>
+          <!-- ***** TODO 1. 세 단계 학습 계획을 나타내는 ol 요소 전체 작성하기 *****-->
+          <ol>
+            <li>문서 골격 읽기</li>
+            <li>목록 만들기</li>
+            <li>CSS 시작하기</li>
+            <li>ol>li*3 수행</li>
+          </ol>
+          <!-- ************************************************************** -->
+
+          <ul>
+            <li>공책 준비하기</li>
+            <!-- ***** TODO 2. 준비물 목록의 두 번째 li 요소 전체 작성하기 *****-->
+            
+            <!-- ************************************************************** -->
+          </ul>
+        </div>
+        <div class="result-panel">
+          <h3>화면 해석</h3>
+          <p>
+            큰 제목 아래 문단이 보이고, 세 계획은 1·2·3 번호로 표시된다.<br />
+            HTML에 적은 순서가 읽는 순서가 된다.
+          </p>
+        </div>
+        <div class="callout is-warning">
+          <h3>혼동하기 쉬운 점</h3>
+          <p>
+            <code>ol</code> 바로 안에는 문장을 쓰지 않고 <code>li</code> 항목을
+            넣는다.<br />
+            번호를 직접 입력하는 것보다 구조를 유지하기 쉽다.
+          </p>
+        </div>
+      </section>
+      <section class="lesson-section">
+        <div class="section-heading">
+          <p class="section-kicker">ORDER OR GROUP</p>
+          <h2>순서가 의미를 가지는지 먼저 판단한다</h2>
+        </div>
+        <p>
+          조리 순서나 단계처럼 앞뒤가 바뀌면 뜻이 달라지는 목록은
+          <code>ol</code>을 사용한다.<br />
+          준비물이나 관심 분야처럼 같은 묶음이라는 사실이 중요하면
+          <code>ul</code>이 알맞다.
+        </p>
+        <p>
+          브라우저가 번호나 글머리표를 자동으로 표시하므로 항목을 추가하거나
+          삭제해도 순서를 다시 입력할 필요가 없다.<br />
+          CSS로 표시 모양이 바뀌어도 목록이라는 HTML 구조와 부모·자식 관계는
+          유지된다.
+        </p>
+      </section>
+      <section class="lesson-section">
+        <div class="section-heading">
+          <p class="section-kicker">EXAMPLE</p>
+          <h2>목록 안의 목록으로 부모·자식·후손을 구분한다</h2>
+        </div>
+        <ul class="lesson-points">
+          <li>하위 목록은 상위 <code>ul</code> 바로 아래가 아니라, 해당 항목인 <code>li</code> 안에 넣는다.<br />여행 준비 전체와 그 안의 준비물 그룹이라는 의미가 중첩 구조에 남는다.</li>
+          <li>바깥 <code>ul</code>의 직접 자식은 두 개의 <code>li</code>이다.<br />여권과 충전기는 한 단계 더 안쪽에 있으므로 바깥 목록의 후손이지만 직접 자식은 아니다.</li>
+          <li>들여쓰기는 사람에게 관계를 보여 준다. 실제 부모·자식 관계는 여는 태그와 닫는 태그의 위치가 결정한다.<br />이 차이는 뒤에서 공백 선택자와 <code>&gt;</code> 선택자를 비교할 때 다시 사용한다.</li>
+        </ul>
+        <pre><code>&lt;ul class="travel-list"&gt;
+  &lt;li&gt;교통편 예약&lt;/li&gt;
+  &lt;li&gt;준비물
+    &lt;ul&gt;
+      &lt;li&gt;여권&lt;/li&gt;
+      &lt;li&gt;충전기&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+        <div class="demo-surface">
+          <!-- ***** TODO 3. 준비물 li 안에 하위 ul과 두 li를 작성하기 *****-->
+<ul class="travel-list">
+  <li>교통편 예약</li>
+  <li>준비물
+    <ul>
+      <li>여권</li>
+      <li>충전기</li>
+    </ul>
+  </li>
+</ul>
+
+          <!-- ************************************************************** -->
+        </div>
+        <p>바깥 목록 항목은 2개, 문서 전체의 <code>li</code>는 4개이다.<br />“바로 아래 항목”과 “안쪽의 모든 항목”은 서로 다른 범위이다.</p>
+      </section>
+      <nav class="lesson-pagination" aria-label="차시 이동">
+        <a href="01-html-document.html">이전: 문서 골격</a>
+        <a href="03-semantic-layout.html">다음: 의미 있는 레이아웃(시맨틱)</a>
+      </nav>
+    </main>
+  </body>
+</html>
+  

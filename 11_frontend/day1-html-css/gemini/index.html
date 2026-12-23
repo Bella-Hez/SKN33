@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>사내 업무 문서 RAG 검색</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <!-- 헤더 영역 -->
+    <header class="header">
+    <h1>사내 업무 문서 Q&A</h1>
+    <span class="badge">예시 질문 1개만 지원 · API 미연결</span>
+    </header>
+
+    <main class="main-content">
+    <!-- 1. 질문 입력 영역 -->
+    <section class="card question-section">
+        <form id="search-form" class="search-form" onsubmit="return false;">
+        <label for="question-input" class="form-label">업무 문서 질문</label>
+        <div class="input-group">
+            <input 
+            type="text" 
+            id="question-input" 
+            class="form-input" 
+            placeholder="예: 휴가 신청 방법은?"
+            >
+            <button type="submit" id="search-btn" class="submit-btn">검색</button>
+        </div>
+        </form>
+    </section>
+
+    <!-- 하단 2열 영역 (좌: 검색 결과, 우: 답변) -->
+    <div class="bottom-grid">
+        <!-- 2. 검색 결과 영역 -->
+        <section class="card">
+        <h2 class="section-title">검색 결과</h2>
+        <div id="search-result" class="status-box">
+            <p class="status-text"></p>
+        </div>
+        </section>
+
+        <!-- 3. 답변 확인 영역 -->
+        <section class="card">
+        <h2 class="section-title">답변</h2>
+        <div id="answer-result" class="status-box">
+            <p class="status-text"></p>
+        </div>
+        </section>
+    </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
